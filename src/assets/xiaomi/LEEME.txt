@@ -1,0 +1,32 @@
+CARPETA DE FOTOS — XIAOMI / REDMI
+
+Pon aquí una foto por equipo (png, jpg, jpeg o webp).
+El nombre del archivo debe ser el del equipo (o el id). No hay que tocar código:
+la foto aparece sola en la tarjeta y en el detalle. Sin foto se muestra un ícono.
+Consejo: fondo transparente o blanco, imagen cuadrada o vertical.
+
+NOMBRE DEL ARCHIVO (id)  ->  EQUIPO
+xiaomi-15-ultra.png  ->  Xiaomi 15 Ultra
+xiaomi-15.png  ->  Xiaomi 15
+xiaomi-15t-pro.png  ->  Xiaomi 15T Pro
+xiaomi-15t.png  ->  Xiaomi 15T
+xiaomi-14-ultra.png  ->  Xiaomi 14 Ultra
+xiaomi-14t-pro.png  ->  Xiaomi 14T Pro
+xiaomi-14t.png  ->  Xiaomi 14T
+xiaomi-14.png  ->  Xiaomi 14
+redmi-note-14-pro-plus-5g.png  ->  Redmi Note 14 Pro+ 5G
+redmi-note-14-pro-5g.png  ->  Redmi Note 14 Pro 5G
+redmi-note-14-pro.png  ->  Redmi Note 14 Pro
+redmi-note-14-5g.png  ->  Redmi Note 14 5G
+redmi-note-14.png  ->  Redmi Note 14
+redmi-note-14s.png  ->  Redmi Note 14S
+redmi-note-13-pro-plus-5g.png  ->  Redmi Note 13 Pro+ 5G
+redmi-note-13-pro-5g.png  ->  Redmi Note 13 Pro 5G
+redmi-note-13.png  ->  Redmi Note 13
+redmi-15.png  ->  Redmi 15
+redmi-15c.png  ->  Redmi 15C
+redmi-14c.png  ->  Redmi 14C
+redmi-13.png  ->  Redmi 13
+redmi-13c.png  ->  Redmi 13C
+redmi-a5.png  ->  Redmi A5
+redmi-a3.png  ->  Redmi A3

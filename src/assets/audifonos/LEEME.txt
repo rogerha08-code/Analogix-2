@@ -1,0 +1,23 @@
+CARPETA DE FOTOS — AUDÍFONOS
+
+Pon aquí una foto por audífono (png, jpg, jpeg o webp).
+El nombre del archivo debe ser el del equipo (o el id). No hay que tocar código:
+la foto aparece sola en la tarjeta y en el detalle. Sin foto se muestra un ícono de audífonos.
+Consejo: fondo transparente o blanco, imagen cuadrada o vertical.
+
+NOMBRE DEL ARCHIVO (id)  ->  EQUIPO
+airpods-pro-3.png  ->  AirPods Pro 3
+airpods-4.png  ->  AirPods 4
+sony-wh-1000xm6.png  ->  Sony WH-1000XM6
+sony-wf-1000xm6.png  ->  Sony WF-1000XM6
+jbl-tune-770nc.png  ->  JBL Tune 770NC
+jbl-live-780nc.png  ->  JBL Live 780NC
+jbl-tune-buds-2.png  ->  JBL Tune Buds 2
+beats-studio-pro.png  ->  Beats Studio Pro
+beats-solo-4.png  ->  Beats Solo 4
+bose-quietcomfort-ultra.png  ->  Bose QuietComfort Ultra
+bose-quietcomfort-ultra-earbuds.png  ->  Bose QuietComfort Ultra Earbuds
+huawei-freebuds-pro-4.png  ->  Huawei FreeBuds Pro 4
+soundcore-liberty-5.png  ->  Soundcore Liberty 5
+skullcandy-crusher-anc-2.png  ->  Skullcandy Crusher ANC 2
+sennheiser-momentum-4-wireless.png  ->  Sennheiser Momentum 4 Wireless

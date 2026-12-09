@@ -1,0 +1,24 @@
+CARPETA DE FOTOS — TABLETS
+
+Pon aquí una foto por tablet (png, jpg, jpeg o webp).
+El nombre del archivo debe ser el del equipo (o el id). No hay que tocar código:
+la foto aparece sola en la tarjeta y en el detalle. Sin foto se muestra un ícono de tablet.
+Consejo: fondo transparente o blanco, imagen cuadrada o vertical.
+
+NOMBRE DEL ARCHIVO (id)  ->  EQUIPO
+ipad-pro-13-m4.png  ->  iPad Pro 13" M4
+ipad-air-11-m3.png  ->  iPad Air 11" M3
+ipad-11.png  ->  iPad 11.ª generación
+ipad-mini-a17-pro.png  ->  iPad mini A17 Pro
+galaxy-tab-s10-ultra.png  ->  Samsung Galaxy Tab S10 Ultra
+galaxy-tab-s10-plus.png  ->  Samsung Galaxy Tab S10+
+galaxy-tab-s10-fe.png  ->  Samsung Galaxy Tab S10 FE
+galaxy-tab-a9-plus.png  ->  Samsung Galaxy Tab A9+
+xiaomi-pad-7.png  ->  Xiaomi Pad 7
+xiaomi-pad-7-pro.png  ->  Xiaomi Pad 7 Pro
+redmi-pad-pro.png  ->  Redmi Pad Pro
+lenovo-tab-p12.png  ->  Lenovo Tab P12
+lenovo-legion-tab.png  ->  Lenovo Legion Tab
+huawei-matepad-11-5.png  ->  Huawei MatePad 11.5"
+huawei-matepad-pro-13.png  ->  Huawei MatePad Pro 13.2"
+honor-pad-9.png  ->  Honor Pad 9

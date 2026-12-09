@@ -1,0 +1,23 @@
+CARPETA DE FOTOS — CONSOLAS
+
+Pon aquí una foto por consola (png, jpg, jpeg o webp).
+El nombre del archivo debe ser el del equipo (o el id). No hay que tocar código:
+la foto aparece sola en la tarjeta y en el detalle. Sin foto se muestra un ícono de consola.
+Consejo: fondo transparente o blanco, imagen cuadrada o vertical.
+
+NOMBRE DEL ARCHIVO (id)  ->  EQUIPO
+playstation-5-slim.png  ->  PlayStation 5 Slim
+playstation-5-slim-digital.png  ->  PlayStation 5 Slim Digital
+playstation-5-pro.png  ->  PlayStation 5 Pro
+playstation-4-slim.png  ->  PlayStation 4 Slim
+playstation-4-pro.png  ->  PlayStation 4 Pro
+xbox-series-x.png  ->  Xbox Series X
+xbox-series-s.png  ->  Xbox Series S
+xbox-one-x.png  ->  Xbox One X
+nintendo-switch-2.png  ->  Nintendo Switch 2
+nintendo-switch-oled.png  ->  Nintendo Switch OLED
+nintendo-switch-lite.png  ->  Nintendo Switch Lite
+steam-deck-oled.png  ->  Steam Deck OLED
+asus-rog-ally-x.png  ->  ASUS ROG Ally X
+lenovo-legion-go.png  ->  Lenovo Legion Go
+msi-claw.png  ->  MSI Claw

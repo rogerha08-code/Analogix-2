@@ -1,0 +1,32 @@
+CARPETA DE FOTOS — RELOJES INTELIGENTES
+
+Pon aquí una foto por reloj (png, jpg, jpeg o webp).
+El nombre del archivo debe ser el del equipo (o el id). No hay que tocar código:
+la foto aparece sola en la tarjeta y en el detalle. Sin foto se muestra un ícono de reloj.
+Consejo: fondo transparente o blanco, imagen cuadrada o vertical.
+
+NOMBRE DEL ARCHIVO (id)  ->  EQUIPO
+apple-watch-ultra-3.png  ->  Apple Watch Ultra 3
+apple-watch-series-11.png  ->  Apple Watch Series 11
+apple-watch-se-3.png  ->  Apple Watch SE 3
+apple-watch-series-10.png  ->  Apple Watch Series 10
+apple-watch-series-9.png  ->  Apple Watch Series 9
+apple-watch-ultra-2.png  ->  Apple Watch Ultra 2
+galaxy-watch8.png  ->  Samsung Galaxy Watch8
+galaxy-watch8-classic.png  ->  Samsung Galaxy Watch8 Classic
+galaxy-watch-ultra.png  ->  Samsung Galaxy Watch Ultra
+galaxy-watch-fe.png  ->  Samsung Galaxy Watch FE
+google-pixel-watch-4.png  ->  Google Pixel Watch 4
+google-pixel-watch-3.png  ->  Google Pixel Watch 3
+xiaomi-watch-s4.png  ->  Xiaomi Watch S4
+redmi-watch-5.png  ->  Redmi Watch 5
+xiaomi-smart-band-10.png  ->  Xiaomi Smart Band 10
+xiaomi-smart-band-9-pro.png  ->  Xiaomi Smart Band 9 Pro
+huawei-watch-gt-5-pro.png  ->  Huawei Watch GT 5 Pro
+huawei-watch-gt-5.png  ->  Huawei Watch GT 5
+huawei-watch-fit-4.png  ->  Huawei Watch Fit 4
+garmin-fenix-8.png  ->  Garmin Fenix 8
+garmin-forerunner-265.png  ->  Garmin Forerunner 265
+garmin-venu-3.png  ->  Garmin Venu 3
+amazfit-balance.png  ->  Amazfit Balance
+amazfit-active-2.png  ->  Amazfit Active 2
